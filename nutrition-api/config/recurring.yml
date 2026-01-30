@@ -1,0 +1,4 @@
+production:
+  invalidate_past_pending_appointments:
+    class: InvalidatePastPendingAppointmentsJob
+    schedule: every day at midnight utc

@@ -1,0 +1,15 @@
+Appointment Confirmed
+
+Hi <%= @appointment.patient_name %>,
+
+Your appointment with <%= @nutritionist.name %> has been accepted.
+
+<% start_time = @appointment.start_time.in_time_zone(@appointment.timezone) %>
+<% end_time = @appointment.end_time.in_time_zone(@appointment.timezone) %>
+
+Appointment Details:
+- Date: <%= start_time.strftime("%A, %B %d, %Y") %>
+- Time: <%= start_time.strftime("%H:%M") %> - <%= end_time.strftime("%H:%M") %>
+- Timezone: <%= @appointment.timezone %>
+
+We look forward to seeing you!

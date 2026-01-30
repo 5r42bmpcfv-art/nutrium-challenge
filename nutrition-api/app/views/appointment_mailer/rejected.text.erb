@@ -1,0 +1,11 @@
+Appointment Declined
+
+Hi <%= @appointment.patient_name %>,
+
+Unfortunately, your appointment request with <%= @nutritionist.name %> could not be accommodated.
+
+Original Request:
+- Date: <%= @appointment.start_time.strftime("%A, %B %d, %Y") %>
+- Time: <%= @appointment.start_time.strftime("%H:%M") %> - <%= @appointment.end_time.strftime("%H:%M") %>
+
+Please feel free to request a different time slot.

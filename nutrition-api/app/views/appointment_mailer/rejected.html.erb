@@ -1,0 +1,13 @@
+<h1>Appointment Declined</h1>
+
+<p>Hi <%= @appointment.patient_name %>,</p>
+
+<p>Unfortunately, your appointment request with <strong><%= @nutritionist.name %></strong> could not be accommodated.</p>
+
+<h2>Original Request</h2>
+<ul>
+  <li><strong>Date:</strong> <%= @appointment.start_time.strftime("%A, %B %d, %Y") %></li>
+  <li><strong>Time:</strong> <%= @appointment.start_time.strftime("%H:%M") %> - <%= @appointment.end_time.strftime("%H:%M") %></li>
+</ul>
+
+<p>Please feel free to request a different time slot.</p>

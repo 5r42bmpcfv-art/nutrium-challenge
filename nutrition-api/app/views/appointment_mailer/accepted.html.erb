@@ -1,0 +1,17 @@
+<h1>Appointment Confirmed</h1>
+
+<p>Hi <%= @appointment.patient_name %>,</p>
+
+<p>Your appointment with <strong><%= @nutritionist.name %></strong> has been accepted.</p>
+
+<% start_time = @appointment.start_time.in_time_zone(@appointment.timezone) %>
+<% end_time = @appointment.end_time.in_time_zone(@appointment.timezone) %>
+
+<h2>Appointment Details</h2>
+<ul>
+  <li><strong>Date:</strong> <%= start_time.strftime("%A, %B %d, %Y") %></li>
+  <li><strong>Time:</strong> <%= start_time.strftime("%H:%M") %> - <%= end_time.strftime("%H:%M") %></li>
+  <li><strong>Timezone:</strong> <%= @appointment.timezone %></li>
+</ul>
+
+<p>We look forward to seeing you!</p>
